@@ -106,3 +106,5 @@ svg.sinea{width:100%;height:auto;border:1px solid var(--line);border-radius:12px
 .word-tip b{color:#e6b877}
 
 .in-progress{font-size:14px;color:var(--gold);border:1px dashed var(--gold);border-radius:10px;padding:6px 12px;display:inline-block;margin-bottom:10px}
+
+.level{font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--terra,#b3673f);margin:2px 0 6px}
