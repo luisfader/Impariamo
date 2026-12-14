@@ -85,11 +85,11 @@ svg.sinea{width:100%;height:auto;border:1px solid var(--line);border-radius:12px
 .shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:14px}
 .novel-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .2s}
 .novel-card:hover{box-shadow:0 10px 26px rgba(45,36,27,.16)}
-.novel-card img{width:100%;aspect-ratio:896/1152;object-fit:cover;display:block;border-radius:0;border-bottom:1px solid var(--line)}
+.novel-card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:0;border-bottom:1px solid var(--line)}
 .card-info{padding:12px 14px 14px}
 .card-info h2{margin:2px 0}
 .card-info .num{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.card-desc{color:var(--muted);font-size:15px;margin-top:6px}
+.card-desc{color:var(--muted);font-size:15px;margin-top:6px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 /* страница романа */
 .novel-head{display:flex;gap:26px;align-items:flex-start;flex-wrap:wrap}
 .novel-head .cover{width:220px;max-width:40%}
@@ -111,4 +111,4 @@ svg.sinea{width:100%;height:auto;border:1px solid var(--line);border-radius:12px
 
 .about{margin-top:30px;text-align:center}
 @media (max-width:960px){.shelf{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.shelf{grid-template-columns:1fr}.novel-card{flex-direction:row;align-items:center;padding:0}.novel-card img{width:96px;aspect-ratio:auto;border-radius:8px;border:1px solid var(--line)}.card-info{padding:8px 12px 12px}}
+@media (max-width:520px){.shelf{grid-template-columns:repeat(2,1fr);gap:12px}.card-info{padding:8px 10px 10px}.card-info h2{font-size:16px}.card-desc{font-size:13px}}
