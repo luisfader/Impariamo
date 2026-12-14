@@ -86,19 +86,35 @@
     </ol>
   </section>
 
-  <section class="domande">
-    <h2>Domande sul racconto · Вопросы по сюжету</h2>
-    <p class="hint">Выберите один правильный вариант из трёх. Ответы — в конце главы.</p>
-    <ol>
-      <li>Che cosa torna alla vita normale?<br>
-        a) la Voce&nbsp;&nbsp;b) la città di Sinea&nbsp;&nbsp;c) le navi</li>
-      <li>Come parla la città del mistero?<br>
-        a) dimentica&nbsp;&nbsp;b) parla per anni&nbsp;&nbsp;c) ha paura</li>
-      <li>Perché il faro ha mostrato la strada?<br>
-        a) Celeste lo sa&nbsp;&nbsp;b) è un segreto del rapitore&nbsp;&nbsp;c) nessuno lo sa, mai</li>
-      <li>Come finisce la storia?<br>
-        a) con paura&nbsp;&nbsp;b) con amore&nbsp;&nbsp;c) con un'altra nave</li>
-    </ol>
+  <section class="quiz">
+    <h2>Quiz · Проверь себя</h2>
+    <p class="hint">Выберите один ответ в каждом вопросе и нажмите «Проверить». В главе четыре вопроса.</p>
+    <div class="q" data-a="b">
+      <p><strong>1.</strong> Che cosa torna alla vita normale?</p>
+      <label><input type="radio" name="q1" value="a"> A. la Voce</label>
+      <label><input type="radio" name="q1" value="b"> B. la città di Sinea</label>
+      <label><input type="radio" name="q1" value="c"> C. le navi</label>
+    </div>
+    <div class="q" data-a="a">
+      <p><strong>2.</strong> Come parla la città del mistero?</p>
+      <label><input type="radio" name="q2" value="a"> A. dimentica</label>
+      <label><input type="radio" name="q2" value="b"> B. parla per anni</label>
+      <label><input type="radio" name="q2" value="c"> C. ha paura</label>
+    </div>
+    <div class="q" data-a="c">
+      <p><strong>3.</strong> Perché il faro ha mostrato la strada?</p>
+      <label><input type="radio" name="q3" value="a"> A. Celeste lo sa</label>
+      <label><input type="radio" name="q3" value="b"> B. è un segreto del rapitore</label>
+      <label><input type="radio" name="q3" value="c"> C. nessuno lo sa, mai</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>4.</strong> Come finisce la storia?</p>
+      <label><input type="radio" name="q4" value="a"> A. con paura</label>
+      <label><input type="radio" name="q4" value="b"> B. con amore</label>
+      <label><input type="radio" name="q4" value="c"> C. con un'altra nave</label>
+    </div>
+    <button id="quiz-btn">Проверить</button>
+    <p id="quiz-result"></p>
   </section>
 
   <details class="soluzioni">
@@ -115,7 +131,6 @@
       <li>di</li>
       <li>Risposta libera.</li>
     </ol>
-    <p><strong>Risposte alle domande sul racconto:</strong> 1-b · 2-a · 3-c · 4-b</p>
   </details>
 
   <nav class="chapnav">
@@ -126,5 +141,6 @@
 </article>
 </main>
 <footer>Impariamo · Le maschere di Sinea · Capitolo 10 · LA FINE</footer>
+<script src="quiz.js"></script>
 </body>
 </html>

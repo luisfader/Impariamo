@@ -18,7 +18,10 @@
   <p class="chapter-ru">«Дорога маяка»</p>
 
   <div class="story">
-    <p>SEGUITE LA LUCE. Che cosa significa?</p>
+    <p>La mattina dopo, nell'ufficio di Matteo, sul tavolo, c'è un disegno a matita: una nave nera nella nebbia, senza luci.</p>
+    <p>E sotto il disegno, una scritta:</p>
+    <span class="nota">SEGUITE LA LUCE.</span>
+    <p>Che cosa significa?</p>
     <p>La notte, Celeste e Matteo guardano il <strong>faro</strong>. La luce va e viene, va e viene. Ma questa notte, la luce fa una cosa strana: si ferma. La luce si ferma su una casa sulla collina: la vecchia <strong>centrale</strong>, accanto alla Colina degli Astròlogi.</p>
     <p>«Il faro ci mostra la strada», dice Matteo.</p>
     <p>«Ma perché il faro ci aiuta?» chiede Celeste.</p>
@@ -35,7 +38,10 @@
 
   <details>
     <summary>Перевод главы на русский</summary>
-    <p>«Идите за светом». Что это значит?</p>
+    <p>Наутро, в кабинете Маттео, на столе — карандашный рисунок: чёрный корабль в тумане, без огней.</p>
+    <p>А под рисунком — надпись:</p>
+    <p><strong>«ИДИТЕ ЗА СВЕТОМ.»</strong></p>
+    <p>Что это значит?</p>
     <p>Ночью Селесте и Маттео смотрят на маяк. Свет ходит и возвращается, ходит и возвращается. Но этой ночью свет делает странную вещь: он останавливается. Свет останавливается на доме на холме: старая электростанция, рядом с Холмом Астрологов.</p>
     <p>«Маяк показывает нам дорогу», — говорит Маттео.</p>
     <p>«Но почему маяк нам помогает?» — спрашивает Селесте.</p>
@@ -88,19 +94,35 @@
     </ol>
   </section>
 
-  <section class="domande">
-    <h2>Domande sul racconto · Вопросы по сюжету</h2>
-    <p class="hint">Выберите один правильный вариант из трёх. Ответы — в конце главы.</p>
-    <ol>
-      <li>Dove porta la luce del faro?<br>
-        a) alla stazione&nbsp;&nbsp;b) alla vecchia centrale&nbsp;&nbsp;c) al mare</li>
-      <li>Che cosa c'è dentro la centrale?<br>
-        a) niente&nbsp;&nbsp;b) corde e dodici segni di maschere&nbsp;&nbsp;c) le maschere</li>
-      <li>Perché il faro aiuta?<br>
-        a) lo sa Celeste&nbsp;&nbsp;b) non lo sa nessuno&nbsp;&nbsp;c) lo sa il rapitore</li>
-      <li>Come trema la mano di Celeste?<br>
-        a) di paura&nbsp;&nbsp;b) non di paura&nbsp;&nbsp;c) dal freddo</li>
-    </ol>
+  <section class="quiz">
+    <h2>Quiz · Проверь себя</h2>
+    <p class="hint">Выберите один ответ в каждом вопросе и нажмите «Проверить». В главе четыре вопроса.</p>
+    <div class="q" data-a="b">
+      <p><strong>1.</strong> Dove porta la luce del faro?</p>
+      <label><input type="radio" name="q1" value="a"> A. alla stazione</label>
+      <label><input type="radio" name="q1" value="b"> B. alla vecchia centrale</label>
+      <label><input type="radio" name="q1" value="c"> C. al mare</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>2.</strong> Che cosa c'è dentro la centrale?</p>
+      <label><input type="radio" name="q2" value="a"> A. niente</label>
+      <label><input type="radio" name="q2" value="b"> B. corde e dodici segni di maschere</label>
+      <label><input type="radio" name="q2" value="c"> C. le maschere</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>3.</strong> Perché il faro aiuta?</p>
+      <label><input type="radio" name="q3" value="a"> A. lo sa Celeste</label>
+      <label><input type="radio" name="q3" value="b"> B. non lo sa nessuno</label>
+      <label><input type="radio" name="q3" value="c"> C. lo sa il rapitore</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>4.</strong> Come trema la mano di Celeste?</p>
+      <label><input type="radio" name="q4" value="a"> A. di paura</label>
+      <label><input type="radio" name="q4" value="b"> B. non di paura</label>
+      <label><input type="radio" name="q4" value="c"> C. dal freddo</label>
+    </div>
+    <button id="quiz-btn">Проверить</button>
+    <p id="quiz-result"></p>
   </section>
 
   <details class="soluzioni">
@@ -117,7 +139,6 @@
       <li>alla</li>
       <li>Risposta libera.</li>
     </ol>
-    <p><strong>Risposte alle domande sul racconto:</strong> 1-b · 2-b · 3-b · 4-b</p>
   </details>
 
   <nav class="chapnav">
@@ -128,5 +149,6 @@
 </article>
 </main>
 <footer>Impariamo · Le maschere di Sinea · Capitolo 4</footer>
+<script src="quiz.js"></script>
 </body>
 </html>

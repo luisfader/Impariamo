@@ -20,7 +20,7 @@
   <div class="story">
     <p>Quel giorno, a Sinea, le strade sono strane. Le persone camminano lente. I negozi chiudono presto. Al porto, i pescatori non pescano: guardano il mare, con gli occhi vuoti.</p>
     <p>Alle 22, la Radio Sinea 101.3 suona una <strong>canzone antica</strong>. È la canzone del teatro — ma nessuno la canta da cent'anni.</p>
-    <p>E poi succede una cosa: gli attori spariti <strong>tornano</strong>. Marco, il maestro Vittorio, gli altri. Camminano per le strade come <strong>sonnambuli</strong>. Gli occhi sono aperti, ma dentro non c'è niente. Non vedono le persone, non sentono le voci. Camminano verso il porto.</p>
+    <p>E poi succede una cosa: gli attori tornano in strada. Marco, il maestro Vittorio, gli altri. Camminano per le strade come <strong>sonnambuli</strong>. Gli occhi sono aperti, ma dentro non c'è niente. Non vedono le persone, non sentono le voci. Camminano verso il porto.</p>
     <p>I gatti li seguono, sempre a dieci passi. I gatti sibilano.</p>
     <p>Celeste e Matteo li seguono anch'essi. La nebbia è spessa. Camminano nel gruppo dei sonnambuli, come attori in un film muto.</p>
     <p>Al porto, tutti si fermano. I sonnambuli guardano il mare. E nel mare, nella <strong>baia di Sinea</strong>, c'è una nave. Una nave nera, senza luci, senza nome. Poi una seconda nave. Poi una terza. <strong>Dodici navi nere nella nebbia</strong>.</p>
@@ -34,7 +34,7 @@
     <summary>Перевод главы на русский</summary>
     <p>В тот день в Синее улицы странные. Люди ходят медленно. Магазины закрываются рано. В порту рыбаки не рыбачат: они смотрят на море пустыми глазами.</p>
     <p>В 22:00 Radio Sinea 101.3 передаёт древнюю песню. Это песня театра — но её никто не пел сто лет.</p>
-    <p>И потом происходит нечто: исчезнувшие актёры возвращаются. Марко, маэстро Витторио, остальные. Они ходят по улицам, как лунатики. Глаза открыты, но внутри пусто. Они не видят людей, не слышат голосов. Они идут к порту.</p>
+    <p>И потом происходит нечто: актёры снова выходят на улицы. Марко, маэстро Витторио, остальные. Они ходят по улицам, как лунатики. Глаза открыты, но внутри пусто. Они не видят людей, не слышат голосов. Они идут к порту.</p>
     <p>Коты идут за ними, всегда в десяти шагах. Коты шипят.</p>
     <p>Селесте и Маттео тоже идут за ними. Туман густой. Они идут в группе лунатиков, как актёры в немом фильме.</p>
     <p>В порту все останавливаются. Лунатики смотрят на море. А в море, в бухте Синеи, стоит корабль. Чёрный корабль, без огней, без имени. Потом второй корабль. Потом третий. <strong>Двенадцать чёрных кораблей в тумане.</strong></p>
@@ -81,19 +81,35 @@
     </ol>
   </section>
 
-  <section class="domande">
-    <h2>Domande sul racconto · Вопросы по сюжету</h2>
-    <p class="hint">Выберите один правильный вариант из трёх. Ответы — в конце главы.</p>
-    <ol>
-      <li>Dove camminano i sonnambuli?<br>
-        a) verso il teatro&nbsp;&nbsp;b) verso il porto&nbsp;&nbsp;c) verso la collina</li>
-      <li>Quante navi ci sono nella baia?<br>
-        a) una&nbsp;&nbsp;b) tre&nbsp;&nbsp;c) dodici</li>
-      <li>Che cosa fa la luce del faro?<br>
-        a) si spegne&nbsp;&nbsp;b) conta le navi&nbsp;&nbsp;c) parla</li>
-      <li>Chi non smette di guardare il mare?<br>
-        a) i gatti&nbsp;&nbsp;b) i pescatori&nbsp;&nbsp;c) gli attori</li>
-    </ol>
+  <section class="quiz">
+    <h2>Quiz · Проверь себя</h2>
+    <p class="hint">Выберите один ответ в каждом вопросе и нажмите «Проверить». В главе четыре вопроса.</p>
+    <div class="q" data-a="b">
+      <p><strong>1.</strong> Dove camminano i sonnambuli?</p>
+      <label><input type="radio" name="q1" value="a"> A. verso il teatro</label>
+      <label><input type="radio" name="q1" value="b"> B. verso il porto</label>
+      <label><input type="radio" name="q1" value="c"> C. verso la collina</label>
+    </div>
+    <div class="q" data-a="c">
+      <p><strong>2.</strong> Quante navi ci sono nella baia?</p>
+      <label><input type="radio" name="q2" value="a"> A. una</label>
+      <label><input type="radio" name="q2" value="b"> B. tre</label>
+      <label><input type="radio" name="q2" value="c"> C. dodici</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>3.</strong> Che cosa fa la luce del faro?</p>
+      <label><input type="radio" name="q3" value="a"> A. si spegne</label>
+      <label><input type="radio" name="q3" value="b"> B. conta le navi</label>
+      <label><input type="radio" name="q3" value="c"> C. parla</label>
+    </div>
+    <div class="q" data-a="a">
+      <p><strong>4.</strong> Chi non smette di guardare il mare?</p>
+      <label><input type="radio" name="q4" value="a"> A. i gatti</label>
+      <label><input type="radio" name="q4" value="b"> B. i pescatori</label>
+      <label><input type="radio" name="q4" value="c"> C. gli attori</label>
+    </div>
+    <button id="quiz-btn">Проверить</button>
+    <p id="quiz-result"></p>
   </section>
 
   <details class="soluzioni">
@@ -110,7 +126,6 @@
       <li>il</li>
       <li>Risposta libera.</li>
     </ol>
-    <p><strong>Risposte alle domande sul racconto:</strong> 1-b · 2-c · 3-b · 4-a</p>
   </details>
 
   <nav class="chapnav">
@@ -121,5 +136,6 @@
 </article>
 </main>
 <footer>Impariamo · Le maschere di Sinea · Capitolo 5</footer>
+<script src="quiz.js"></script>
 </body>
 </html>

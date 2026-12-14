@@ -80,19 +80,35 @@
     </ol>
   </section>
 
-  <section class="domande">
-    <h2>Domande sul racconto · Вопросы по сюжету</h2>
-    <p class="hint">Выберите один правильный вариант из трёх. Ответы — в конце главы.</p>
-    <ol>
-      <li>Chi c'era sulle navi nere?<br>
-        a) lo sa Celeste&nbsp;&nbsp;b) nessuno lo sa&nbsp;&nbsp;c) lo sa il rapitore</li>
-      <li>Le navi nere, dove vanno?<br>
-        a) tornano alla baia&nbsp;&nbsp;b) spariscono nella nebbia&nbsp;&nbsp;c) entrano in città</li>
-      <li>Dove sono le maschere alla fine?<br>
-        a) sulla nave&nbsp;&nbsp;b) nel porto&nbsp;&nbsp;c) nelle cassapanche, chiuse a chiave</li>
-      <li>Che cosa pensa Celeste alla fine?<br>
-        a) alla nave nera e al faro&nbsp;&nbsp;b) alla festa&nbsp;&nbsp;c) a Marco</li>
-    </ol>
+  <section class="quiz">
+    <h2>Quiz · Проверь себя</h2>
+    <p class="hint">Выберите один ответ в каждом вопросе и нажмите «Проверить». В главе четыре вопроса.</p>
+    <div class="q" data-a="b">
+      <p><strong>1.</strong> Chi c'era sulle navi nere?</p>
+      <label><input type="radio" name="q1" value="a"> A. lo sa Celeste</label>
+      <label><input type="radio" name="q1" value="b"> B. nessuno lo sa</label>
+      <label><input type="radio" name="q1" value="c"> C. lo sa il rapitore</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>2.</strong> Le navi nere, dove vanno?</p>
+      <label><input type="radio" name="q2" value="a"> A. tornano alla baia</label>
+      <label><input type="radio" name="q2" value="b"> B. spariscono nella nebbia</label>
+      <label><input type="radio" name="q2" value="c"> C. entrano in città</label>
+    </div>
+    <div class="q" data-a="c">
+      <p><strong>3.</strong> Dove sono le maschere alla fine?</p>
+      <label><input type="radio" name="q3" value="a"> A. sulla nave</label>
+      <label><input type="radio" name="q3" value="b"> B. nel porto</label>
+      <label><input type="radio" name="q3" value="c"> C. nelle cassapanche, chiuse a chiave</label>
+    </div>
+    <div class="q" data-a="a">
+      <p><strong>4.</strong> Che cosa pensa Celeste alla fine?</p>
+      <label><input type="radio" name="q4" value="a"> A. alla nave nera e al faro</label>
+      <label><input type="radio" name="q4" value="b"> B. alla festa</label>
+      <label><input type="radio" name="q4" value="c"> C. a Marco</label>
+    </div>
+    <button id="quiz-btn">Проверить</button>
+    <p id="quiz-result"></p>
   </section>
 
   <details class="soluzioni">
@@ -109,7 +125,6 @@
       <li>alla</li>
       <li>Risposta libera.</li>
     </ol>
-    <p><strong>Risposte alle domande sul racconto:</strong> 1-b · 2-b · 3-c · 4-a</p>
   </details>
 
   <nav class="chapnav">
@@ -120,5 +135,6 @@
 </article>
 </main>
 <footer>Impariamo · Le maschere di Sinea · Capitolo 9</footer>
+<script src="quiz.js"></script>
 </body>
 </html>
