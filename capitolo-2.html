@@ -133,6 +133,47 @@
     </ol>
   </section>
 
+  <section class="quiz">
+    <h2>Quiz · Проверь себя</h2>
+    <p class="hint">Выберите один ответ в каждом вопросе и нажмите «Проверить». В главе пять вопросов.</p>
+    <div class="q" data-a="a">
+      <p><strong>1.</strong> Che cosa porta il detective?</p>
+      <label><input type="radio" name="q1" value="a"> A. Un cappello grigio e una sciarpa lunga</label>
+      <label><input type="radio" name="q1" value="b"> B. Un ombrello rosso</label>
+      <label><input type="radio" name="q1" value="c"> C. Una borsa nera</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>2.</strong> Come si chiama il detective?</p>
+      <label><input type="radio" name="q2" value="a"> A. Vittorio</label>
+      <label><input type="radio" name="q2" value="b"> B. Matteo Renna</label>
+      <label><input type="radio" name="q2" value="c"> C. Marco</label>
+    </div>
+    <div class="q" data-a="c">
+      <p><strong>3.</strong> Che cosa chiede il detective a Celeste?</p>
+      <label><input type="radio" name="q3" value="a"> A. «Dove abiti?»</label>
+      <label><input type="radio" name="q3" value="b"> B. «Hai fame?»</label>
+      <label><input type="radio" name="q3" value="c"> C. «Che cosa sai delle maschere?»</label>
+    </div>
+    <div class="q" data-a="b">
+      <p><strong>4.</strong> Quante maschere consegna il collezionista al teatro?</p>
+      <label><input type="radio" name="q4" value="a"> A. Sei</label>
+      <label><input type="radio" name="q4" value="b"> B. Dodici</label>
+      <label><input type="radio" name="q4" value="c"> C. Venti</label>
+    </div>
+    <div class="q" data-a="a">
+      <p><strong>5.</strong> Che cosa dice il detective quando Celeste esce?</p>
+      <label><input type="radio" name="q5" value="a"> A. «Non uscire di notte»</label>
+      <label><input type="radio" name="q5" value="b"> B. «Vieni con me»</label>
+      <label><input type="radio" name="q5" value="c"> C. «Fai colazione»</label>
+    </div>
+  <button id="quiz-btn">Проверить</button>
+    <p id="quiz-result"></p>
+    <details class="soluzioni">
+      <summary>Soluzioni del quiz · Ответы теста</summary>
+      <ol><li>A</li><li>B</li><li>C</li><li>B</li><li>A</li></ol>
+    </details>
+  </section>
+
   <details class="soluzioni">
     <summary>Soluzioni · Ответы</summary>
     <ol>
@@ -156,5 +197,6 @@
 </article>
 </main>
 <footer>Impariamo · Le maschere di Sinea · Capitolo 2</footer>
+<script src="quiz.js"></script>
 </body>
 </html>

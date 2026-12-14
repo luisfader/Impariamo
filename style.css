@@ -53,3 +53,15 @@ h2{font-size:24px;margin:30px 0 6px}
 .chap-links li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:16px}
 .chap-links li:last-child{border-bottom:none}
 .chap-links .soon-item{color:var(--muted);font-style:italic}
+/* quiz */
+.quiz label{display:block;padding:4px 10px;border-radius:8px;cursor:pointer;font-size:16px}
+.quiz label.ok{background:#e9f3e4}
+.quiz label.bad{background:#f7e2dc}
+.quiz button{font:inherit;padding:8px 20px;border-radius:10px;border:1px solid var(--terra);background:var(--paper);color:var(--terra);cursor:pointer;margin-top:10px}
+.quiz button:hover{background:var(--terra);color:var(--paper)}
+#quiz-result{margin-top:10px}
+/* mappa */
+.carta-img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.luoghi{margin-top:16px}
+.luoghi li{padding:4px 0;border-bottom:1px dashed var(--line)}
+.maplink{display:inline-block;margin-top:14px;font-size:15px}
