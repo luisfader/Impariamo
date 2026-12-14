@@ -112,3 +112,4 @@ svg.sinea{width:100%;height:auto;border:1px solid var(--line);border-radius:12px
 .about{margin-top:30px;text-align:center}
 @media (max-width:960px){.shelf{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.shelf{grid-template-columns:repeat(2,1fr);gap:12px}.card-info{padding:8px 10px 10px}.card-info h2{font-size:16px}.card-desc{font-size:13px}}
+.story img{display:block;width:100%;max-width:440px;height:auto;margin:16px auto;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
