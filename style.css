@@ -1,0 +1,43 @@
+:root{
+  --cream:#faf6ee; --paper:#fffdf7; --ink:#2d241b; --muted:#8a7a68;
+  --terra:#a4442e; --terra-dark:#7c3322; --gold:#c99a3c; --line:#e8ddcc;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font:17px/1.75 Georgia,'Times New Roman',serif}
+a{color:var(--terra)}
+.topbar{display:flex;align-items:baseline;gap:14px;padding:20px 32px;border-bottom:1px solid var(--line);background:var(--paper)}
+.topbar .brand{font-size:26px;font-weight:700;letter-spacing:.08em;color:var(--terra);text-decoration:none}
+.topbar .brand-sub{color:var(--muted);font-size:14px;font-style:italic}
+main{max-width:760px;margin:0 auto;padding:40px 24px}
+.hero h1{font-size:38px;letter-spacing:.04em;line-height:1.2}
+.series-note{color:var(--muted);font-style:italic;margin:6px 0 18px}
+.hero .lede{max-width:56ch}
+.chapters{margin-top:34px;display:grid;gap:14px}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 24px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(164,68,46,.12)}
+.card .num{font-size:13px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.card h2{font-size:24px;margin:4px 0 2px}
+.card .sub{color:var(--muted)}
+.card .info{margin-top:10px;font-size:14px;color:var(--terra)}
+.card.soon{opacity:.55;pointer-events:none}
+.howto{margin-top:36px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+.howto h3{margin-bottom:8px}
+.howto ol{padding-left:22px}
+footer{max-width:760px;margin:0 auto;padding:26px 24px 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+/* chapter page */
+.chapter-meta{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.chapter-ru{color:var(--muted);font-style:italic;margin-bottom:26px}
+.story p{margin-bottom:1.1em;max-width:60ch}
+.story .nota{display:block;text-align:center;letter-spacing:.12em;font-weight:700;margin:1.6em 0;padding:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--terra)}
+details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 20px;margin:26px 0}
+details summary{cursor:pointer;font-weight:700;color:var(--terra)}
+details[open] summary{margin-bottom:10px}
+.vocab table{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}
+.vocab td{padding:5px 10px;border-bottom:1px solid var(--line)}
+.vocab td:first-child{width:45%;font-weight:700}
+.esercizi ol{padding-left:24px;display:grid;gap:12px}
+.esercizi .opt{color:var(--muted)}
+.soluzioni ol{padding-left:24px;display:grid;gap:6px}
+.chapnav{display:flex;justify-content:space-between;margin-top:34px;font-size:15px}
+h2{font-size:24px;margin:30px 0 6px}
+.hint{color:var(--muted);font-size:14px;margin-bottom:14px}
