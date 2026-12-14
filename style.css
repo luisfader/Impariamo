@@ -41,3 +41,5 @@ details[open] summary{margin-bottom:10px}
 .chapnav{display:flex;justify-content:space-between;margin-top:34px;font-size:15px}
 h2{font-size:24px;margin:30px 0 6px}
 .hint{color:var(--muted);font-size:14px;margin-bottom:14px}
+
+.chapter-ill{display:block;width:100%;border-radius:12px;border:1px solid var(--line);margin:0 0 26px}
