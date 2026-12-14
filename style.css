@@ -45,7 +45,7 @@ h2{font-size:24px;margin:30px 0 6px}
 .chapter-ill{display:block;width:100%;border-radius:12px;border:1px solid var(--line);margin:0 0 26px}
 .biblio-title{font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:44px}
 .novel{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:14px}
-.cover{width:230px;max-width:42%;flex:none;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(45,36,27,.18)}
+.cover{width:150px;max-width:36%;flex:none;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(45,36,27,.18)}
 .novel-info{flex:1;min-width:250px}
 .author{font-style:italic;color:var(--terra);margin:2px 0 12px}
 .novel .desc{max-width:52ch}
@@ -72,3 +72,11 @@ svg.sinea{width:100%;height:auto;border:1px solid var(--line);border-radius:12px
 .chap-links{columns:2;column-gap:36px}
 .chap-links li{break-inside:avoid}
 .chapnav{gap:14px}
+
+.rating{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+.rating .stars{color:var(--gold);letter-spacing:4px;font-size:19px}
+.rating-label{font-size:14px;color:var(--muted)}
+.excerpt{border-left:3px solid var(--terra);background:rgba(164,68,46,.06);padding:10px 16px;margin:14px 0;border-radius:0 10px 10px 0}
+.excerpt-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:6px}
+.excerpt p{margin:4px 0;font-style:italic;color:var(--muted);max-width:56ch}
+.excerpt-note{font-weight:700;color:var(--terra);letter-spacing:.1em;font-style:normal}
