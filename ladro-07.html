@@ -4,9 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ladro di cuori · Il falsario di opere d'arte · Impariamo</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
+<input id="nav-toggle" type="checkbox" hidden>
+<aside class="sidebar">
+  <a class="brand" href="index.html">Impariamo</a>
+  <div class="side-sub">l’italiano con una storia</div>
+  <nav class="side-nav">
+    <div class="side-title">Romanzi</div>
+    <a href="index.html">Biblioteca</a>
+    <a href="romanzo-1.html">01 · Le maschere di Sinea<small>детектив · Livello A1</small></a>
+    <a href="romanzo-2.html">02 · Amore in biblioteca<small>B1–B2</small></a>
+    <a href="romanzo-3.html">03 · Ladro di cuori<small>avventura · A1–A2</small></a>
+    <a href="romanzo-4.html">04 · La squadra invincibile<small>commedia · A1–A2</small></a>
+    <a href="romanzo-5.html">05 · Il presepe di Martina<small>Natale · A1</small></a>
+    <a href="romanzo-6.html">06 · Natale a Roma<small>Natale · A1</small></a>
+    <div class="side-title">Lezioni</div>
+    <a href="lezioni.html">Lezioni · Corso A1<small>десять уроков для начинающих</small></a>
+    <a href="lezione-01.html">1 · Alfabeto e pronuncia</a>
+    <a href="lezione-02.html">2 · Saluti e presentazioni</a>
+    <a href="lezione-03.html">3 · Gli articoli</a>
+    <a href="lezione-04.html">4 · Essere e avere</a>
+    <a href="lezione-05.html">5 · I numeri da 0 a 20</a>
+    <a href="lezione-06.html">6 · I verbi in -are</a>
+    <a href="lezione-07.html">7 · La famiglia</a>
+    <a href="lezione-08.html">8 · Al caffè</a>
+    <a href="lezione-09.html">9 · Il tempo e le ore</a>
+    <a href="lezione-10.html">10 · Buon Natale!</a>
+    <div class="side-title">Extra</div>
+    <a href="personaggi.html">Scheda dei personaggi</a>
+    <a href="carta.html">Carta di Sinea</a>
+  </nav>
+</aside>
+<label for="nav-toggle" class="nav-burger" aria-label="Menu">☰</label>
+<script>
+(function(){var p=location.pathname.split('/').pop()||'index.html';
+var links=document.querySelectorAll('.side-nav a');
+for(var i=0;i<links.length;i++){if(links[i].getAttribute('href')===p){links[i].classList.add('current');break;}}
+var b=document.querySelector('.nav-burger');
+if(b){b.addEventListener('click',function(){var sb=document.querySelector('.sidebar');if(sb){sb.classList.add('was-open');}});
+document.addEventListener('click',function(e){var t=document.getElementById('nav-toggle');if(!t)return;if(t.checked&&e.target.closest('.sidebar')===null&&e.target.closest('.nav-burger')===null){t.checked=false;}});}
+})();
+</script>
+
 <header class="topbar">
   <a class="brand" href="index.html">Impariamo</a>
   <span class="brand-sub">Ladro di cuori</span>
